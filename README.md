@@ -3,7 +3,9 @@
 Manual QA testing documentation and test cases by Anupam Tripathi.
 
 ## Projects
-- **SauceDemo (Swag Labs)** — Smoke test suite verifying product sorting, adding items to the cart, cart display, and item removal.
-  - URL: https://www.saucedemo.com/
-  - Environment: Linux Mint, Google Chrome
-  - File: [`test-cases/saucedemo-smoke-tests.md`](test-cases/saucedemo-smoke-tests.md)
+
+* **SauceDemo (Swag Labs)** — Manual test suites covering core user flows and negative validation scenarios.
+  * URL: https://www.saucedemo.com/
+  * Environment: Linux Mint, Google Chrome
+  * Smoke Tests: `test-cases/saucedemo-smoke-tests.md` (TC-001 to TC-004)
+  * Negative Tests: `test-cases/saucedemo-negative-tests.md` (TC-005 to TC-012)
